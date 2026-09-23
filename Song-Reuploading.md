@@ -15,11 +15,11 @@ Here's how you reupload a song to a Private Server
 
 ![](https://file.garden/ZSHQnWTvf253N27v/gdphps/re6.jpg)
 
-# Song Uploading Rules
+## Song Uploading Rules
 
 1. Don't upload songs that are already in Newgrounds
 1. Please don't fucking spam this if you're not going to use the song on your level
 
-# Song Deletion Request
+## Song Deletion Request
 
 Not available as of right now.
