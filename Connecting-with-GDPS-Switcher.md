@@ -10,5 +10,6 @@ To connect to FilipinoPS with GDPS Switcher Mod, You need 2 of the following:
 1. Tap "New" to add a server
 1. Set the server name you want, but we recommend typing "FilipinoPS" into the Server Name Text Box
 1. Set server url to https://gdph.ps.fhgdps.com/
+1. You can set the Save Name to something like "FilipinoPS", You may find it useful if you are planning to reupload your own levels to this server
 1. Once you're done, Tap "Save"
 1. Tap "Use" on FilipinoPS Server to connect and restart the game.
